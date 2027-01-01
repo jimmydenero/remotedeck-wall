@@ -9,9 +9,9 @@
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <title>RemoteDeck · Live wall</title>
-<link rel="icon" href="icons/favicon.ico" sizes="32x32">
-<link rel="icon" href="icons/favicon.svg" type="image/svg+xml">
-<link rel="apple-touch-icon" href="icons/apple-touch-icon.png" sizes="180x180">
+<link rel="icon" href="icons/favicon.ico?v=2" sizes="32x32">
+<link rel="icon" href="icons/favicon.svg?v=2" type="image/svg+xml">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png?v=2" sizes="180x180">
 <style>html,body{margin:0;height:100%;background:#000;overflow:hidden;overscroll-behavior:none}</style>
 </head>
 <body>
@@ -22,7 +22,7 @@ font-family:-apple-system,"SF Pro Display","SF Pro Text",BlinkMacSystemFont,"Seg
 .rd *{box-sizing:border-box}
 .rd-bar{position:absolute;inset:0 0 auto;height:48px;z-index:5;display:grid;grid-template-columns:1fr auto 1fr;align-items:center;padding:0 22px;background:#161617cc;backdrop-filter:saturate(1.8) blur(20px);-webkit-backdrop-filter:saturate(1.8) blur(20px);border-bottom:1px solid var(--line)}
 .rd-brand{display:inline-flex;align-items:center;gap:8px;font-size:18px;font-weight:600;letter-spacing:-.04em;color:var(--ink)}
-.rd-brand svg{width:24px;height:24px}
+.rd-brand svg{width:auto;height:1.3em}
 .rd-nav{display:flex;gap:26px;font-size:12.5px;color:var(--ink2)}
 .rd-nav span{cursor:default;opacity:.85}.rd-nav span:hover{opacity:1;color:#fff}
 .rd-nav .on{color:#fff;opacity:1}
@@ -87,13 +87,7 @@ background:radial-gradient(120% 90% at 50% 40%,transparent 45%,#000000b0 100%),l
 <div class="rd" id="rd">
   <div class="rd-bar">
     <div class="rd-brand">
-      <svg viewBox="0 0 64 64" aria-hidden="true"><defs><linearGradient id="rdf" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#9aa1ad"/></linearGradient></defs>
-        <g transform="translate(-3 -6) scale(1.2)">
-          <rect x="22" y="9" width="21" height="39" rx="6.5" fill="#d9dde4" opacity=".26" transform="rotate(-24 22 48)"/>
-          <rect x="22" y="9" width="21" height="39" rx="6.5" fill="#d9dde4" opacity=".55" stroke="#161617" stroke-width="2" transform="rotate(-12 22 48)"/>
-          <rect x="22" y="9" width="21" height="39" rx="6.5" fill="url(#rdf)" stroke="#161617" stroke-width="2"/>
-          <rect x="29" y="13.6" width="7" height="2.4" rx="1.2" fill="#0b0d11b3"/>
-        </g></svg>
+      <svg viewBox="17 5 30 54" fill="currentColor" aria-hidden="true"><path d="M17 47.8A11.2 11.2 0 0 1 28.2 59H25.5A8.5 8.5 0 0 1 17 50.5Z"/><path d="M17 37.3A21.7 21.7 0 0 1 38.7 59H31.8A14.8 14.8 0 0 0 17 44.2Z"/><path d="M17 26.8A32.2 32.2 0 0 1 47 47.3V50.5A8.5 8.5 0 0 1 42.28 58.11A25.3 25.3 0 0 0 17 33.7Z"/><path d="M17 13.5A8.5 8.5 0 0 1 25.5 5H38.5A8.5 8.5 0 0 1 47 13.5V39.46A35.8 35.8 0 0 0 17 23.2Z"/></svg>
       <span>remotedeck</span>
     </div>
     <nav class="rd-nav"><span class="on">Live wall</span><span>Product</span><span>Pricing</span><span>Agents</span><span>FAQ</span></nav>
